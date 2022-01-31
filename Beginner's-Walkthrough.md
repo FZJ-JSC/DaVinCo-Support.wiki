@@ -1,3 +1,7 @@
 Welcome to the Beginner's Walkthrough!
 
 In this Tutorial you will get a first basic walkthrough through **DaVinCo** and the most basic functions and features!
+
+If you are the one who is trying to share a 3D-Model with other users and you want to user the full potential of *DaVinCo*, your first step is [Creating a Dataset](https://github.com/FZJ-JSC/DaVinCo-Support/wiki/Datasets). This is optional however, as you are also able to share that model without converting it to a Dataset beforehand. Regardless of your decision, to present your Data you need to [Host a Session](https://github.com/FZJ-JSC/DaVinCo-Support/wiki/Host-a-Session). Once that is done, others can see the Session in the *Join Session* window and can join your Session
+
+When inside a Session, you can use the [Tools](https://github.com/FZJ-JSC/DaVinCo-Support/wiki/Tools) to apply a variety of actions to the displayed model or the world around it, like writing comments or taking screenshots. If you are interested in saving all those modifications (e.g., to prepare some comments on the displayed data beforehand and then loading it in the multiplayer) you can use [Save the current State](https://github.com/FZJ-JSC/DaVinCo-Support/wiki/Saving-the-current-State)
